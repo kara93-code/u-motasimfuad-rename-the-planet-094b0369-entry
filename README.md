@@ -7,10 +7,10 @@
 One line, under 200 characters: a funny new name for a planet of our solar
 system, plus the why in the same breath.
 
-> Jupiter is now 'The Teenager': it has had the same giant spot for 300 years and still will not cover it up.
+> We renamed Venus 'Monday': its day lasts longer than its whole year.
 
-The Great Red Spot is a storm wider than Earth that has raged for 300+ years,
-so the name is earned by a spot that never goes away.
+Venus takes 243 Earth days to spin once but only 225 days to orbit the
+Sun, so its day really is longer than its year — a Monday that never ends.
 
 ## Run it
 

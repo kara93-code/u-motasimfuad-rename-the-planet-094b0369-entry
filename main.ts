@@ -1,15 +1,17 @@
 // SPDX-License-Identifier: MIT
 // Rename the Planet — one line written to /output/entry.txt.
-// Draft entry (version A): Jupiter as "The Teenager". The Great Red
-// Spot is a storm wider than Earth that has raged for 300+ years, so
-// the name is earned by a spot that never goes away.
+// Chosen entry (version B, picked by the specialist): Venus as
+// "Monday". Venus spins once in 243 Earth days but orbits the Sun in
+// 225, so its day really is longer than its year — a Monday that
+// never ends. The laugh comes from that idea, not from a pun on
+// the planet's real name.
 import { mkdirSync, writeFileSync, chmodSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LIMIT = 200;
 
 const entry =
-  "Jupiter is now 'The Teenager': it has had the same giant spot for 300 years and still will not cover it up.";
+  "We renamed Venus 'Monday': its day lasts longer than its whole year.";
 
 function problems(line: string): string[] {
   const found: string[] = [];
@@ -18,6 +20,8 @@ function problems(line: string): string[] {
   if (/[\r\n]/.test(line)) found.push("must be one line");
   if (line.trim() !== line) found.push("leading or trailing whitespace");
   if (!/\S/.test(line)) found.push("blank entry");
+  const words = line.split(/\s+/).filter(Boolean).length;
+  if (words > 40) found.push(`too loose: ${words} words`);
   return found;
 }
 
